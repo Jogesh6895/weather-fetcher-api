@@ -22,7 +22,7 @@ keywords = [
     "weather-tool",
 ]
 authors = [
-    {name = "Your Name", email = "your.email@example.com"}
+    {name = "Jogesh Kumar Ghadai", email = "jogesh6895@gmail.com"}
 ]
 classifiers = [
     "Development Status :: 4 - Beta",

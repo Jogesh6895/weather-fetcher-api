@@ -59,6 +59,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - API documentation via FastAPI's auto-generated docs
 - Development guidelines for AI agents
 - Example usage scripts
+- MIT License added to the repository
 
 ## [1.0.0] - 2026-01-12
 
