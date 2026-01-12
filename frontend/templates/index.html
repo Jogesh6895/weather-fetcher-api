@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Data Fetcher</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Weather Data Fetcher</h1>
+            <p class="subtitle">Current, Historical, and Forecasted Weather Data</p>
+        </header>
+
+        <main class="main-content">
+            <div class="mode-selector">
+                <h2>Select Weather Mode</h2>
+                <div class="mode-buttons">
+                    <button class="mode-btn active" data-mode="current">Current</button>
+                    <button class="mode-btn" data-mode="historical">Historical</button>
+                    <button class="mode-btn" data-mode="forecast">Forecast</button>
+                </div>
+            </div>
+
+            <div id="current-mode" class="mode-content active">
+                <div class="form-section">
+                    <h3>Current Weather</h3>
+                    <form id="current-form">
+                        <div class="form-group">
+                            <label for="current-location">Location</label>
+                            <input type="text" id="current-location" placeholder="Enter city name (e.g., London)" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="current-units">Units</label>
+                                <select id="current-units">
+                                    <option value="metric">Metric (°C)</option>
+                                    <option value="imperial">Imperial (°F)</option>
+                                    <option value="standard">Standard (K)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="current-lang">Language</label>
+                                <select id="current-lang">
+                                    <option value="en">English</option>
+                                    <option value="hi">Hindi</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-primary">Get Current Weather</button>
+                    </form>
+                </div>
+            </div>
+
+            <div id="historical-mode" class="mode-content">
+                <div class="form-section">
+                    <h3>Historical Weather</h3>
+                    <form id="historical-form">
+                        <div class="form-group">
+                            <label for="historical-days">Days Back (1-5)</label>
+                            <input type="number" id="historical-days" min="1" max="5" value="1" required>
+                            <small>Note: Free tier supports up to 5 days back</small>
+                        </div>
+                        <div class="form-group">
+                            <label for="historical-units">Units</label>
+                            <select id="historical-units">
+                                <option value="metric">Metric (°C)</option>
+                                <option value="imperial">Imperial (°F)</option>
+                                <option value="standard">Standard (K)</option>
+                            </select>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="historical-viz">
+                                Generate Visualization
+                            </label>
+                        </div>
+                        <button type="submit" class="btn-primary">Get Historical Weather</button>
+                    </form>
+                </div>
+            </div>
+
+            <div id="forecast-mode" class="mode-content">
+                <div class="form-section">
+                    <h3>Weather Forecast</h3>
+                    <form id="forecast-form">
+                        <div class="form-group">
+                            <label for="forecast-days">Forecast Days</label>
+                            <input type="number" id="forecast-days" min="1" max="7" value="5" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="forecast-exclude">Exclude Data Blocks</label>
+                            <input type="text" id="forecast-exclude" placeholder="current, minutely, hourly, daily, alerts (comma-separated)">
+                            <small>Separate multiple values with commas</small>
+                        </div>
+                        <div class="form-group">
+                            <label for="forecast-units">Units</label>
+                            <select id="forecast-units">
+                                <option value="metric">Metric (°C)</option>
+                                <option value="imperial">Imperial (°F)</option>
+                                <option value="standard">Standard (K)</option>
+                            </select>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="forecast-viz">
+                                Generate Visualization
+                            </label>
+                        </div>
+                        <button type="submit" class="btn-primary">Get Forecast</button>
+                    </form>
+                </div>
+            </div>
+
+            <div id="results-section" class="results-section hidden">
+                <h3>Results</h3>
+                <div id="loading" class="loading hidden">
+                    <div class="spinner"></div>
+                    <p>Loading weather data...</p>
+                </div>
+                <div id="weather-summary" class="weather-summary hidden"></div>
+                <div id="raw-data" class="raw-data hidden">
+                    <h4>Raw Data</h4>
+                    <pre id="raw-data-content"></pre>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Powered by OpenWeatherMap API</p>
+            <p>&copy; 2026 Weather Data Fetcher. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
