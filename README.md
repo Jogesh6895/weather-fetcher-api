@@ -1,5 +1,18 @@
 # Weather Fetcher API
 
+[![Python](https://img.shields.io/badge/Python-3.8+-blue)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-Framework-009688)](https://fastapi.tiangolo.com/)
+[![OpenWeatherMap](https://img.shields.io/badge/OpenWeatherMap-API-orange)](https://openweathermap.org/api)
+[![CLI](https://img.shields.io/badge/CLI-Tool-green)](https://github.com/yourusername/weather_fetcher_api)
+[![REST API](https://img.shields.io/badge/REST-API-blueviolet)](https://github.com/yourusername/weather_fetcher_api)
+[![Web UI](https://img.shields.io/badge/Web-UI-ff69b4)](https://github.com/yourusername/weather_fetcher_api)
+[![Data Visualization](https://img.shields.io/badge/Data-Visualization-9cf)](https://matplotlib.org/)
+[![Security](https://img.shields.io/badge/Security-Encryption-red)](https://cryptography.io/)
+[![Tests](https://img.shields.io/badge/Tests-Pytest-brightgreen)](https://docs.pytest.org/)
+[![Code Quality](https://img.shields.io/badge/Code%20Quality-Black%20%7C%20Flake8%20%7C%20MyPy-yellow)](https://github.com/yourusername/weather_fetcher_api)
+[![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-success)](CONTRIBUTING.md)
+
 A comprehensive Python weather data fetcher CLI tool with REST API and web dashboard. Retrieve current weather, historical weather data, and weather forecasts from OpenWeatherMap API. Features multi-mode CLI, RESTful API endpoints, data visualization, encrypted API key management, and responsive web UI for seamless weather data integration.
 
 ## Features
